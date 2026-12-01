@@ -1,5 +1,7 @@
 # Craft Gates
 
+![Craft Gates: real bugs, turned into checks that fail the run before you open a preview.](assets/readme-header.jpg)
+
 Small, runnable quality checks for designers building real web apps with AI (Claude Code, Cursor, Codex).
 
 Prompting an agent to "make sure it looks great on mobile" works maybe 80% of the time. Turning real visual and behavioral bugs into tiny, runnable exit-code checks makes the other 20% impossible to ship by accident.

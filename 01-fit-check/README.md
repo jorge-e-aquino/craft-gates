@@ -5,6 +5,23 @@ Most automated mobile checks only test `documentElement.scrollWidth`. That misse
 
 `fit-check.mjs` opens your app at **320px** (small phone) and **390px** (standard iPhone), optionally clicks a trigger to open a sheet/modal, and checks **every visible child element** for sideways scroll or right-edge spill. It exits `1` if anything leaks.
 
+![Left: the page check sees 0px of overflow. Right: fit-check finds an English | Español toggle 49px past its card edge.](media/diagram.jpg)
+
+## Where it came from
+A QA suite on a cooking app passed 437 checks. On a real iPhone, the Kitchen tools bottom sheet still slid sideways: a full-width English | Español toggle inside a two-column chef card ran past the card edge, while `documentElement.scrollWidth` reported no overflow. The same pre-fix build, re-run with this check's logic in Chrome:
+
+```text
+FAIL 390px  page overflow 0px  offenders: .tools-body right+0 scrollX+49 | .chef-langs.seg right+33 scrollX+0 | button right+30 scrollX+0
+FAIL 320px  page overflow 0px  offenders: .tools-body right+0 scrollX+84 | .chef-langs.seg right+68 scrollX+0 | button right+65 scrollX+0
+```
+
+After the fix (language and play on one row inside each card):
+
+```text
+ok   390px  page overflow 0px
+ok   320px  page overflow 0px
+```
+
 ## Quick start (1 command)
 
 Requires Node 18+, `puppeteer-core` (`npm i -D puppeteer-core`), and local Google Chrome.
