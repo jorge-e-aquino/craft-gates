@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Flowline</title>
+<style>
+  body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; color: #111827; background: #fff; }
+  section { padding: 80px; position: relative; }
+  .center { background: #0b0f19; color: #e5e7eb; overflow: hidden; }
+  .grain { position: absolute; inset: 0; pointer-events: none; opacity: .35;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+  .ascii { font-size: 14px; color: #9ca3af; }
+  .window { width: 760px; margin-top: 32px; background: #111827; border-radius: 12px; padding: 12px; }
+  .chrome { display: flex; gap: 6px; margin-bottom: 12px; }
+  .chrome i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+  .rows { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+  .rows span { font-size: 10px; color: #9ca3af; padding: 4px; }
+  .how hr { border: 0; border-top: 1px solid #e5e7eb; margin: 24px 0; }
+  .how p { max-width: 720px; }
+</style></head>
+<body>
+  <section class="center">
+    <div class="grain"></div>
+    <h2>Your command center</h2>
+    <p class="ascii">░▒▓ SYSTEM ONLINE ▓▒░</p>
+    <p class="ascii">+------------------------+</p>
+    <div class="window">
+      <div class="chrome"><i style="background:#ef4444"></i><i style="background:#f59e0b"></i><i style="background:#22c55e"></i></div>
+      <div class="rows">
+        <span>Run</span><span>Status</span><span>Owner</span><span>Time</span><span>Cost</span>
+        <span>build-114</span><span>passed</span><span>ana</span><span>2m</span><span>$0.04</span>
+        <span>build-115</span><span>passed</span><span>li</span><span>3m</span><span>$0.05</span>
+        <span>build-116</span><span>failed</span><span>sam</span><span>1m</span><span>$0.01</span>
+        <span>build-117</span><span>queued</span><span>ana</span><span>0m</span><span>$0.00</span>
+        <span>build-118</span><span>passed</span><span>kim</span><span>4m</span><span>$0.06</span>
+        <span>build-119</span><span>passed</span><span>li</span><span>2m</span><span>$0.03</span>
+      </div>
+    </div>
+  </section>
+  <section class="how">
+    <h2>Seamless workflow automation for modern teams</h2>
+    <p>Our seamless workflow automation helps modern teams unlock new levels of speed.</p>
+    <hr>
+    <p>Elevate every handoff with intelligent routing that adapts to how your people work.</p>
+    <hr>
+    <p>Whether you're a startup or an enterprise, Flowline grows with you.</p>
+    <hr>
+    <svg width="640" height="300" viewBox="0 0 640 300">
+      <g font-size="11" fill="#374151">
+        <rect x="10" y="20" width="90" height="36" fill="none" stroke="#6366f1"/><text x="20" y="42">Trigger</text>
+        <rect x="130" y="20" width="90" height="36" fill="none" stroke="#6366f1"/><text x="140" y="42">Router</text>
+        <rect x="250" y="20" width="90" height="36" fill="none" stroke="#6366f1"/><text x="260" y="42">Policy</text>
+        <rect x="370" y="20" width="90" height="36" fill="none" stroke="#6366f1"/><text x="380" y="42">Queue</text>
+        <rect x="490" y="20" width="90" height="36" fill="none" stroke="#6366f1"/><text x="500" y="42">Worker</text>
+        <rect x="10" y="140" width="90" height="36" fill="none" stroke="#ec4899"/><text x="20" y="162">Cache</text>
+        <rect x="130" y="140" width="90" height="36" fill="none" stroke="#ec4899"/><text x="140" y="162">Store</text>
+        <rect x="250" y="140" width="90" height="36" fill="none" stroke="#ec4899"/><text x="260" y="162">Index</text>
+        <rect x="370" y="140" width="90" height="36" fill="none" stroke="#ec4899"/><text x="380" y="162">Audit</text>
+        <rect x="490" y="140" width="90" height="36" fill="none" stroke="#ec4899"/><text x="500" y="162">Alerts</text>
+        <text x="20" y="260">Ingress</text><text x="260" y="260">Control plane</text><text x="500" y="260">Egress</text>
+        <line x1="100" y1="38" x2="130" y2="38" stroke="#9ca3af"/><line x1="220" y1="38" x2="250" y2="38" stroke="#9ca3af"/>
+        <line x1="340" y1="38" x2="370" y2="38" stroke="#9ca3af"/><line x1="460" y1="38" x2="490" y2="38" stroke="#9ca3af"/>
+      </g>
+    </svg>
+  </section>
+</body></html>

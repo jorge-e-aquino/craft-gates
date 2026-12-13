@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Lightform reference: Swiss editorial</title>
+<style>
+  body { margin: 0; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; color: #111; background: #f6f5f2; }
+  header.site { display: flex; justify-content: space-between; padding: 24px 80px; border-bottom: 1px solid #d9d7d2; }
+  header.site nav a { margin-left: 24px; color: #111; text-decoration: none; font-size: 15px; }
+  section { padding: 96px 80px; }
+  .label { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: #555; margin: 0 0 20px; }
+  h1 { font-size: 112px; line-height: .95; letter-spacing: -0.025em; font-weight: 500; margin: 0 0 32px; max-width: 1100px; }
+  h2 { font-size: 48px; letter-spacing: -0.02em; font-weight: 500; margin: 0 0 24px; }
+  p { font-size: 19px; line-height: 1.5; max-width: 640px; color: #333; }
+  table { width: 100%; border-collapse: collapse; font-size: 18px; }
+  td { padding: 20px 0; border-top: 1px solid #d9d7d2; vertical-align: top; }
+  td.ix { width: 80px; font-family: "SF Mono", Menlo, monospace; font-size: 14px; color: #666; font-variant-numeric: tabular-nums; }
+  figure { margin: 0; position: relative; }
+  figure img { width: 100%; display: block; }
+  figure .scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.55), rgba(0,0,0,0) 60%); }
+  figcaption { font-size: 14px; color: #555; margin-top: 12px; }
+  ul.journal { list-style: none; padding: 0; margin: 0; }
+  ul.journal li { display: flex; gap: 32px; padding: 16px 0; border-bottom: 1px solid #d9d7d2; font-size: 18px; }
+  ul.journal time { font-family: "SF Mono", Menlo, monospace; font-size: 14px; color: #666; }
+  blockquote { font-size: 32px; font-style: italic; line-height: 1.3; margin: 0; max-width: 900px; }
+  pre { background: #ecebe7; padding: 20px; font-size: 14px; }
+  footer { padding: 40px 80px; font-size: 14px; color: #555; border-top: 1px solid #d9d7d2; }
+</style></head>
+<body>
+  <header class="site"><strong>Lightform</strong><nav><a href="#work">Work</a><a href="#services">Services</a><a href="#journal">Journal</a></nav></header>
+  <section id="hero">
+    <p class="label">Studio, Tampa</p>
+    <h1>Brands and websites for local businesses</h1>
+    <p>I design the brand, build the site and wire it into the tools you <em>already</em> use, so the phone rings and the calendar fills.</p>
+  </section>
+  <section id="work">
+    <h2>Recent work</h2>
+    <figure><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='700'%3E%3Crect width='1200' height='700' fill='%23515a52'/%3E%3Ccircle cx='820' cy='300' r='220' fill='%237c8a76'/%3E%3C/svg%3E" alt="Run club members at the start line" width="1200" height="700"><div class="scrim"></div></figure>
+    <figcaption>Chasing The Vibes, Tampa. Brand, site and owner dashboard.</figcaption>
+  </section>
+  <section id="services">
+    <h2>Services</h2>
+    <table>
+      <tr><td class="ix">01</td><td>Brand</td><td>Logo, colors and type you can use everywhere.</td></tr>
+      <tr><td class="ix">02</td><td>Website</td><td>Fast pages that explain what you do and how to book.</td></tr>
+      <tr><td class="ix">03</td><td>Booking and forms</td><td>Connected to the booking tool you already pay for.</td></tr>
+      <tr><td class="ix">04</td><td>Care</td><td>Edits, hosting and checks each month.</td></tr>
+    </table>
+  </section>
+  <section id="numbers">
+    <h2>Page weight</h2>
+    <p>This page against the median home page, in kilobytes.</p>
+    <svg data-art="chart" role="img" aria-label="Page weight chart" width="720" height="260" viewBox="0 0 720 260">
+      <g font-size="12" fill="#444">
+        <rect x="40" y="40" width="60" height="180" fill="#bdbab3"/><text x="40" y="240">Median</text>
+        <rect x="140" y="200" width="60" height="20" fill="#111"/><text x="140" y="240">Ours</text>
+        <text x="0" y="44">2,652</text><text x="0" y="204">332</text><text x="0" y="124">1,500</text>
+        <text x="240" y="240">Mobile</text><text x="340" y="240">Desktop</text><text x="440" y="240">Images</text>
+        <text x="540" y="240">Scripts</text><text x="640" y="240">Fonts</text><text x="240" y="24">Kilobytes per load</text>
+      </g>
+    </svg>
+  </section>
+  <section id="journal">
+    <h2>Journal</h2>
+    <ul class="journal">
+      <li><time datetime="2026-12-13">2026-12-13</time><span>First studio letter</span></li>
+      <li><time datetime="2026-11-30">2026-11-30</time><span>Why the site has no pop-ups</span></li>
+      <li><time datetime="2026-11-12">2026-11-12</time><span>A lighter booking page</span></li>
+    </ul>
+  </section>
+  <section id="voice">
+    <blockquote>The site finally sounds like us, and the calendar filled the week it went live.</blockquote>
+    <p>Owner, Chasing The Vibes</p>
+    <pre><code>// build gate
+budget: 400kb
+fonts: 2</code></pre>
+  </section>
+  <footer>Lightform Studio, Tampa FL</footer>
+</body></html>

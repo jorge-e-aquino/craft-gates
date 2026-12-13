@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Owner dashboard</title>
+<style>
+  body { margin: 0; font-family: "Inter", "Helvetica Neue", Arial, sans-serif; color: #18181b; background: #fff; font-size: 15px; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; border-bottom: 1px solid #e4e4e7; }
+  main { padding: 32px; }
+  h1 { font-size: 24px; margin: 0 0 20px; }
+  .filters { display: flex; gap: 8px; margin-bottom: 20px; }
+  .filters button { border: 1px solid #d4d4d8; background: #fff; border-radius: 999px; padding: 6px 14px; font: inherit; font-size: 14px; min-height: 36px; }
+  .filters button[aria-pressed="true"] { background: #18181b; color: #fff; }
+  .stats { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; margin-bottom: 28px; }
+  .stat { border: 1px solid #e4e4e7; border-radius: 10px; padding: 16px; }
+  .stat b { display: block; font-size: 28px; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { text-align: left; padding: 12px 8px; border-bottom: 1px solid #f0f0f2; }
+  td time { font-family: "Geist Mono", monospace; font-size: 13px; color: #52525b; }
+  .st { display: inline-block; border-radius: 999px; padding: 2px 8px; font-size: 12px; background: #f4f4f5; }
+  label { display: block; font-size: 14px; margin: 20px 0 6px; }
+  input { font-size: 17px; padding: 10px 12px; border: 1px solid #d4d4d8; border-radius: 8px; width: 320px; }
+</style></head>
+<body>
+  <header><strong>Bay Yoga</strong><button type="button">Sign out</button></header>
+  <main>
+    <section>
+      <h1>Bookings</h1>
+      <div class="filters" role="toolbar" aria-label="Filter bookings"><button aria-pressed="true">All</button><button aria-pressed="false">Today</button><button aria-pressed="false">This week</button><button aria-pressed="false">Cancelled</button></div>
+      <div class="stats">
+        <div class="stat">Bookings this week<b>42</b>Up from 35 last week</div>
+        <div class="stat">New clients<b>9</b>From the website form</div>
+        <div class="stat">Open slots<b>14</b>Across all classes</div>
+      </div>
+      <table>
+        <tr><th>Client</th><th>Class</th><th>When</th><th>Status</th></tr>
+        <tr><td>Maya L.</td><td>Vinyasa</td><td><time>12-14 07:00</time></td><td><span class="st">Paid</span></td></tr>
+        <tr><td>Jon P.</td><td>Yin</td><td><time>12-14 18:30</time></td><td><span class="st">Paid</span></td></tr>
+        <tr><td>Rosa M.</td><td>Vinyasa</td><td><time>12-15 07:00</time></td><td><span class="st">Unpaid</span></td></tr>
+        <tr><td>Lee K.</td><td>Prenatal</td><td><time>12-15 09:00</time></td><td><span class="st">Paid</span></td></tr>
+      </table>
+      <label for="note">Note for the front desk</label><input id="note" name="note" placeholder="Short note">
+    </section>
+  </main>
+</body></html>

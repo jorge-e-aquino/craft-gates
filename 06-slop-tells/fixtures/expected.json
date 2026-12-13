@@ -1,0 +1,13 @@
+{
+  "slop/saas-landing.html":   { "verdict": "FAIL", "exit": 1, "failingSections": 2, "mustInclude": ["T01","T02","T03","T04","T07","T08","T11","T12","T13","T16","T17","T18","T19","T20"] },
+  "slop/product-story.html":  { "verdict": "FAIL", "exit": 1, "failingSections": 2, "mustInclude": ["T05","T06","T09","T10","T14","T15"] },
+  "slop/pdf-onepager.html":   { "verdict": "FAIL", "exit": 1, "failingSections": 3, "mustInclude": ["T12","T18","T20"] },
+  "edge/two-tells.html":      { "verdict": "WARN", "exit": 0, "failingSections": 0, "exactly": ["T13","T20"] },
+  "edge/allow-no-reason.html":{ "verdict": "FAIL", "exit": 1, "failingSections": 1, "exactly": ["T01","T13","T17"], "note": true },
+  "edge/allow-with-reason.html": { "verdict": "WARN", "exit": 0, "failingSections": 0, "exactly": ["T01","T13"], "allowed": ["T17"] },
+  "edge/drawn-ui.html":       { "verdict": "PASS", "exit": 0, "failingSections": 0, "exactly": [] },
+  "edge/spread.html":         { "verdict": "WARN", "exit": 0, "failingSections": 0, "exactly": ["T04","T11","T13","T18","T19","T20"], "maxPerSection": 1 },
+  "clean/swiss-editorial.html": { "verdict": "PASS", "exit": 0, "failingSections": 0, "maxPerSection": 1 },
+  "clean/proposal-print.html":  { "verdict": "PASS", "exit": 0, "failingSections": 0, "maxPerSection": 1 },
+  "clean/admin-dashboard.html": { "verdict": "PASS", "exit": 0, "failingSections": 0, "maxPerSection": 1 }
+}
